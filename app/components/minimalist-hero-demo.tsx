@@ -1,40 +1,40 @@
-" use client\;
+use client;
 
-import React from \react\;
-import { Facebook, Instagram, Twitter, Linkedin } from \lucide-react\;
-import { MinimalistHero } from \./ui/minimalist-hero\;
+import React from react;
+import { Facebook, Instagram, Phone, Mail } from lucide-react;
+import { MinimalistHero } from ./ui/minimalist-hero;
 
 const MinimalistHeroDemo = () => {
- const navLinks = [
- { label: \HOME\, href: \#\ },
- { label: \PRODUCT\, href: \#\ },
- { label: \STORE\, href: \#\ },
- { label: \ABOUT US\, href: \#\ },
- ];
+  const navLinks = [
+    { label: HOME, href: / },
+    { label: SERVICII, href: #servicii },
+    { label: PRETURI, href: /preturi },
+    { label: CONTACT, href: /contact },
+  ];
 
- const socialLinks = [
- { icon: Facebook, href: \#\ },
- { icon: Instagram, href: \#\ },
- { icon: Twitter, href: \#\ },
- { icon: Linkedin, href: \#\ },
- ];
+  const socialLinks = [
+    { icon: Facebook, href: # },
+    { icon: Instagram, href: # },
+    { icon: Phone, href: tel:0700000000 },
+    { icon: Mail, href: mailto:contact@constructii.ro },
+  ];
 
- return (
- <MinimalistHero
- logoText=\mnmlst.\
- navLinks={navLinks}
- mainText=\Lorem ipsum dolor sit amet consectetur adipiscing elit. Vestibulum ultrices justo vel tempus.\
- readMoreLink=\#\
- imageSrc=\https://ik.imagekit.io/fpxbgsota/image%2013.png?updatedAt=1753531863793\
- imageAlt=\A portrait of a person in a black turtleneck in profile.\
- overlayText={{
- part1: \less is\,
- part2: \more.\,
- }}
- socialLinks={socialLinks}
- locationText=\Arlington Heights IL\
- />
- );
+  return (
+    <MinimalistHero
+      logoText=CONSTRUCTII ILFOV
+      navLinks={navLinks}
+      mainText=Echipa specializata în structuri de rezisten?a, case la ro?u ?i funda?ii. Respectam proiectul, termenele ?i bugetul stabilit.
+      readMoreLink=/preturi
+      imageSrc=https://images.unsplash.com/photo-1504384308090-c894fdcc538d?q=80&w=1000&auto=format&fit=crop
+      imageAlt=Construc?ie profesionala
+      overlayText={{
+        part1: Nu vindem,
+        part2: vise.,
+      }}
+      socialLinks={socialLinks}
+      locationText=Ilfov ?i Bucure?ti
+    />
+  );
 };
 
 export default MinimalistHeroDemo;
